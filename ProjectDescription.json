@@ -1,0 +1,178 @@
+{
+  "ProjectName": "16_bit_cpu",
+  "DLSVersion_LastSaved": "2.1.6",
+  "DLSVersion_EarliestCompatible": "2.0.0",
+  "CreationTime": "2025-11-26T16:18:21.564+05:30",
+  "LastSaveTime": "2025-12-27T21:23:23.595+05:30",
+  "Prefs_MainPinNamesDisplayMode": 0,
+  "Prefs_ChipPinNamesDisplayMode": 2,
+  "Prefs_GridDisplayMode": 0,
+  "Prefs_Snapping": 2,
+  "Prefs_StraightWires": 0,
+  "Prefs_SimPaused": false,
+  "Prefs_SimTargetStepsPerSecond": 300,
+  "Prefs_SimStepsPerClockTick": 100,
+  "AllCustomChipNames":[
+    "and ",
+    "not",
+    "and",
+    "or",
+    "xor ",
+    "d flip flop",
+    "16 bit reg",
+    "cpu",
+    "main",
+    "16 bit buffer",
+    "1bit FA",
+    "ALU",
+    "5 and",
+    "decoder en",
+    "decoder wr",
+    "RAM ROW",
+    "4xRAM ROWS",
+    "4bit pc",
+    "nor",
+    "T FF",
+    "jk flip flop",
+    "7 SEG HEX",
+    "signed chip",
+    "2x1 mux",
+    "3bit counter",
+    "3 to 8 decoder"
+  ],
+  "StarredList":[
+    {
+      "Name":"IN/OUT",
+      "IsCollection":true
+    },
+    {
+      "Name":"NAND",
+      "IsCollection":false
+    },
+    {
+      "Name":"not",
+      "IsCollection":false
+    },
+    {
+      "Name":"and",
+      "IsCollection":false
+    },
+    {
+      "Name":"or",
+      "IsCollection":false
+    },
+    {
+      "Name":"xor ",
+      "IsCollection":false
+    },
+    {
+      "Name":"16 bit reg",
+      "IsCollection":false
+    },
+    {
+      "Name":"main",
+      "IsCollection":false
+    },
+    {
+      "Name":"IN-1",
+      "IsCollection":false
+    },
+    {
+      "Name":"OUT-1",
+      "IsCollection":false
+    },
+    {
+      "Name":"16 bit buffer",
+      "IsCollection":false
+    },
+    {
+      "Name":"decoder en",
+      "IsCollection":false
+    },
+    {
+      "Name":"decoder wr",
+      "IsCollection":false
+    },
+    {
+      "Name":"4xRAM ROWS",
+      "IsCollection":false
+    },
+    {
+      "Name":"LED",
+      "IsCollection":false
+    },
+    {
+      "Name":"4bit pc",
+      "IsCollection":false
+    },
+    {
+      "Name":"nor",
+      "IsCollection":false
+    },
+    {
+      "Name":"T FF",
+      "IsCollection":false
+    },
+    {
+      "Name":"jk flip flop",
+      "IsCollection":false
+    },
+    {
+      "Name":"7 SEG HEX",
+      "IsCollection":false
+    },
+    {
+      "Name":"signed chip",
+      "IsCollection":false
+    },
+    {
+      "Name":"2x1 mux",
+      "IsCollection":false
+    },
+    {
+      "Name":"3bit counter",
+      "IsCollection":false
+    },
+    {
+      "Name":"3 to 8 decoder",
+      "IsCollection":false
+    }
+  ],
+  "ChipCollections":[
+    {
+      "Chips":["NAND","CLOCK","PULSE","KEY","3-STATE BUFFER"],
+      "IsToggledOpen":true,
+      "Name":"BASIC"
+    },
+    {
+      "Chips":["IN-1","IN-4","IN-8","OUT-1","OUT-4","OUT-8"],
+      "IsToggledOpen":false,
+      "Name":"IN/OUT"
+    },
+    {
+      "Chips":["1-4BIT","1-8BIT","4-8BIT","4-1BIT","8-4BIT","8-1BIT"],
+      "IsToggledOpen":true,
+      "Name":"MERGE/SPLIT"
+    },
+    {
+      "Chips":["BUS-1","BUS-4","BUS-8"],
+      "IsToggledOpen":true,
+      "Name":"BUS"
+    },
+    {
+      "Chips":["7-SEGMENT","DOT DISPLAY","RGB DISPLAY","LED"],
+      "IsToggledOpen":true,
+      "Name":"DISPLAY"
+    },
+    {
+      "Chips":["ROM 256×16"],
+      "IsToggledOpen":true,
+      "Name":"MEMORY"
+    },
+    {
+      "Chips":["BUZZER","and ","not","and","or","xor ","d flip flop","16 bit reg","cpu","main","16 bit buffer","1bit FA","ALU","5 and","decoder en","decoder wr","RAM ROW","4xRAM ROWS","4bit pc","nor","T FF","jk flip flop","7 SEG HEX","signed chip","2x1 mux","3bit counter","3 to 8 decoder"],
+      "IsToggledOpen":true,
+      "Name":"OTHER"
+    }
+  ]
+}
